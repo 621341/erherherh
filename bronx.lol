@@ -9,7 +9,7 @@ local StarterGui = game:GetService("StarterGui")
 StarterGui:SetCore("SendNotification", {
     Title = "script loading..",
     Text = "wait 8 seconds to load",
-    Duration = 8, -- seconds the notification stays on screen
+    Duration = 0, -- seconds the notification stays on screen
     Button1 = "Got it"
 })
 
